@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3l0167/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 集靈記王諿琅邪人也仕梁為南康王記室亡後數年妻子困於衣食歲暮諿見形謂婦曰卿困乏衣食妻因與之酒別而去諿曰我若得財物當以相寄後月小女探得金指環一雙御覽七百十八
+  hash: sha256:8cdb40db90e75c8855dc686e4b46941f4abe44382f8f7a04175ad019b20cb7b0
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3l0167_CHANT_001-1a.1-h}
+metadata:
+  title: 集靈記一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3l0167.xml
+hash: sha256:22e10b12d8a7bcf5cdfece22364a692307614fc334b6148a8e83dd37c05b8fa7
