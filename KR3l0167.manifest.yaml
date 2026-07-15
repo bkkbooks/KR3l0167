@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3l0167/v1
 canonical_location: https://kanripo.org/bkk/KR3l0167/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 集靈記一卷
   identifiers:
@@ -36,4 +36,4 @@ table_of_contents:
   label: 集靈記
   type: section
   level: 1
-hash: sha256:66938195673bcc7677efcc19d78773c321f9219351a0dde325cf61a37315eaf7
+hash: sha256:654f03314fb4ca4c1ce10970a20a0a0adcb97faae365bbd162267ba8766bc7e6
